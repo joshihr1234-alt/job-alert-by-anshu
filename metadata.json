@@ -1,0 +1,6 @@
+{
+  "name": "Job alert by Anshu",
+  "description": "Defense exam preparation portal for Agniveer Indian Army, Indian Air Force, Indian Navy, NDA, CDS, AFCAT with Notes, Quizzes, Videos, PYQs, Mock Tests, and Admin Portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
